@@ -36,7 +36,7 @@ A multiplayer whiteboard in the spirit of Excalidraw. Every stroke, move and und
   </picture>
 </a>
 
-Save a link and it becomes a rich card (a YouTube player, a tweet, a GitHub repo, an article summary) that you can search by meaning as well as keywords. Search fuses pgvector and Postgres full-text results, and you can ask questions about your saved links and get cited answers. Ingestion runs on BullMQ workers with retries, and search quality is measured on the public BEIR SciFact benchmark.
+Save a link, and it becomes a rich card (a YouTube player, a tweet, a GitHub repo, an article summary) you can search by meaning and keywords. Search fuses pgvector and Postgres full-text results, and you can ask questions about your saved links and get cited answers. Ingestion runs on BullMQ workers with retries, and search quality is measured on the public BEIR SciFact benchmark.
 
 [Code](https://github.com/SunnyBagal/Recall) · [Live](https://recall.sunnybagal.com) · [Eval results](https://github.com/SunnyBagal/Recall/blob/main/recall-backend/eval/RESULTS.md)
 
@@ -54,7 +54,7 @@ Save a link and it becomes a rich card (a YouTube player, a tweet, a GitHub repo
   </picture>
 </a>
 
-A GitHub Action that reviews TypeScript pull requests on an open model. One reviewer reads only the diff, a second also reads the code that references what changed, and a verifier keeps or drops each finding before one review is posted. I benchmarked it blind against CodeRabbit and Greptile on 29 real-bug PRs: it caught fewer bugs but left far less noise, at about $0.06 a review.
+A GitHub Action that reviews TypeScript pull requests on an open model. One reviewer reads only the diff, a second reads the code that references what changed, and a verifier keeps or drops each finding before posting a review. I benchmarked it blind against CodeRabbit and Greptile on 29 real-bug PRs: it caught fewer bugs but left far less noise, at about $0.06 a review.
 
 [Code](https://github.com/SunnyBagal/TraceHound) · [Live](https://tracehound-tau.vercel.app) · [Full result](https://github.com/SunnyBagal/TraceHound/blob/main/docs/bench/ts-heldout.md)
 
